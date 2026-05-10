@@ -1,0 +1,24 @@
+.navbar {
+  height: 60px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.user-section {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.user-section button {
+  background: #ef4444;
+}
